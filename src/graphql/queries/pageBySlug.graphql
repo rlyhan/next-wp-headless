@@ -1,0 +1,9 @@
+# import HeroBlock from "../fragments/heroFragment.graphql"
+
+query PageBySlugQuery($slug: ID!) {
+  page(id: $slug, idType: URI) {
+    heroBlock {
+      ...HeroBlock
+    }
+  }
+}

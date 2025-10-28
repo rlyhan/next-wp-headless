@@ -1,0 +1,17 @@
+fragment HeroBlock on HeroBlock_Fields {
+  __typename
+  title
+  subtitle
+  backgroundImage {
+    node {
+      altText
+      srcSet
+      sourceUrl
+    }
+  }
+  cta {
+    url
+    title
+    target
+  }
+}
